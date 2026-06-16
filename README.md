@@ -51,7 +51,7 @@ flowchart LR
 
 ```bash
 # Clone and install
-git clone https://github.com/yourusername/bias-news-detection.git
+git clone https://github.com/aabo5/bias-news-detection.git
 cd bias-news-detection
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
@@ -94,9 +94,3 @@ The Linear SVM with TF-IDF features gave the best results:
 
 Python, scikit-learn, TensorFlow/Keras, pandas, NumPy, spaCy, NLTK, matplotlib, seaborn
 
-## Future Improvements
-
-- Try BERT or DistilBERT instead of TF-IDF
-- Add articles from other news sources (BBC, Reuters, etc.)
-- Build a simple web interface with Flask or Streamlit for live predictions
-- Test if the model generalizes to other controversial topics
