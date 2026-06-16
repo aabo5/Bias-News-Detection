@@ -51,7 +51,7 @@ flowchart LR
 
 ```bash
 # Clone and install
-git clone https://github.com/yourusername/bias-news-detection.git
+git clone https://github.com/aabo5/bias-news-detection.git
 cd bias-news-detection
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
