@@ -1,6 +1,6 @@
 # 📰 Bias Detection in News Articles
 
-> **University Course Project** — Comparing ML models for detecting editorial bias in news coverage of the Israel-Palestine conflict.
+> **University Course Project** Comparing ML models for detecting editorial bias in news coverage of the Israel-Palestine conflict.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikit-learn&logoColor=white)
